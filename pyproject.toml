@@ -5,7 +5,7 @@ description = "Shared manifest, agent, artifact, and grading contracts for Vals 
 requires-python = ">=3.12"
 readme = "README.md"
 dependencies = [
-    "create-benchmark-service",
+    "create-benchmark-service @ git+https://github.com/vals-ai/Valkyrie.git@cbs-v0.78.2#subdirectory=packages/create-benchmark-service",
     "pydantic>=2.0",
     "pyyaml>=6.0",
 ]
@@ -46,6 +46,3 @@ target-version = "py312"
 
 [tool.uv]
 exclude-newer = "7 days"
-
-[tool.uv.sources]
-create-benchmark-service = { git = "https://github.com/vals-ai/Valkyrie.git", tag = "cbs-v0.78.2", subdirectory = "packages/create-benchmark-service" }
